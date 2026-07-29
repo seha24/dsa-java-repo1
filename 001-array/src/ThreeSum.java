@@ -17,6 +17,12 @@ public class ThreeSum {
         System.out.println(sortAndTwoPointersApproach(array2));
     }
 
+    /*
+        []
+        ------------
+        [[-5, 1, 4], [-2, 0, 2], [-2, 1, 1]]
+    */
+
     public static List<List<Integer>> sortAndTwoPointersApproach(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
 
