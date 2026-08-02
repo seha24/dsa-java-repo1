@@ -76,6 +76,9 @@ public class LongestSubstringWithoutRepeatingCharacters {
         }
 
         return maxLength;
+
+        //Tc: O(n)
+        //Sc: O(1)
     }
 
 }
