@@ -71,8 +71,6 @@ public class MergeTwoSortedLists {
         //Sc: O(n + m) due to the callstack created by the recursive calls
     }
 
-
-
     private static void printList(ListNode head) {
         ListNode curr = head;
         while (curr != null) {
