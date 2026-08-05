@@ -47,6 +47,9 @@ public class ReorderList {
         }
 
          return head;
+
+        //Tc: O(n)
+        //Sc: O(1)
     }
 
     private static void printList(ListNode head) {
