@@ -36,7 +36,7 @@ public class ReverseLinkedList {
         printList(reversedHead2);
     }
 
-    private static ListNode reverseListRecursiveReversalApproach(ListNode head) {
+    public static ListNode reverseListRecursiveReversalApproach(ListNode head) {
         ListNode prev = null;
         ListNode curr = head;
 
