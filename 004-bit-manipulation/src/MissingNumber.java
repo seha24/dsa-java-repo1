@@ -6,12 +6,12 @@ public class MissingNumber {
 
         int[] nums1 = {0,9,5,7,6,4,2,3,1};
 
-        System.out.println(missingNumberBruteForce(nums1));
+        System.out.println(missingNumberBruteForceLinearSearch(nums1));
         System.out.println(missingNumberGaussianSummationFormula(nums1));
         System.out.println(missingNumberXORMethod(nums1));
     }
 
-    public static int missingNumberBruteForce(int[] nums ) {
+    public static int missingNumberBruteForceLinearSearch(int[] nums ) {
 
         int n  = nums.length;
 
@@ -67,7 +67,7 @@ public class MissingNumber {
 
         return xorExpected ^ xorActual;
 
-        //Tc: O(n) 
+        //Tc: O(n)
         //Sc: O(1)
     }
 
