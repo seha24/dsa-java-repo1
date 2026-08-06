@@ -1,7 +1,6 @@
 //leetCode #54
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 public class SpiralMatrix {
@@ -10,7 +9,6 @@ public class SpiralMatrix {
 
         int[][] matrix1 = {{1,2,3}, {4,5,6}, {7,8,9}};
         System.out.println(spiralOrderLayerByLayerTraversalUsingFourPointers(matrix1));
-
     }
 
     public static List<Integer> spiralOrderLayerByLayerTraversalUsingFourPointers(int[][] matrix) {
