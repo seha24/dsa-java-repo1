@@ -22,6 +22,17 @@ public class SetMatrixZeroes {
         System.out.println("-------------------------------------------");
         setZeroesMarkerArrayUsingAuxiliaryRowAndColumnArrays(matrix2);
         System.out.println(Arrays.deepToString(matrix2));
+
+
+        System.out.println();
+        System.out.println();
+
+        int[][] matrix3 = {{123,45,67}, {12,0,567}, {15,67,89}};
+        System.out.println(Arrays.deepToString(matrix3));
+
+        System.out.println("-------------------------------------------");
+        setZeroesInPlaceMarkerUsingFirstRowAndColumnAsFlags(matrix3);
+        System.out.println(Arrays.deepToString(matrix2));
     }
 
     public static void setZeroesBruteForce(int[][] matrix) {
@@ -142,7 +153,8 @@ public class SetMatrixZeroes {
             }
         }
 
-   
+        //Tc: O(m * n)
+        //Sc: O(1)
     }
 
 }
