@@ -40,8 +40,8 @@ public class MaximumDepthOfBinaryTree {
 
         return Math.max(leftDepth, rightDepth) + 1;
 
-        //Tc: O()
-        //Sc: O()
+        //Tc: O(n)  every single node in the tree must be processed
+        //Sc: O(h)  h is the height of the tree;
     }
 
 }
