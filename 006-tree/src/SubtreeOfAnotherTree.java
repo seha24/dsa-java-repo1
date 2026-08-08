@@ -25,6 +25,9 @@ public class SubtreeOfAnotherTree {
         return isSubtreeRecursiveDFSPreorderPreorderApproach(root.left, subRoot)
                 || isSubtreeRecursiveDFSPreorderPreorderApproach(root.right, subRoot);
 
+
+        //Tc: O(m * n)
+        //Sc: O(h1 + h2)
     }
 
 }
