@@ -13,7 +13,6 @@ public class BinaryTreeLevelOrderTraversal {
                 new TreeNode(20, new TreeNode(15), new TreeNode(7)));
 
         System.out.println(levelOrderIterativeBreadthFirstSearchBFSWithAQueue(root1));
-
     }
 
     public static List<List<Integer>> levelOrderIterativeBreadthFirstSearchBFSWithAQueue(TreeNode root)
