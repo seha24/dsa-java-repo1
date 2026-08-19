@@ -1,4 +1,3 @@
-
 //leetCode #198
 
 public class HouseRobberI {
