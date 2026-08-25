@@ -23,6 +23,7 @@ public class MergeIntervals {
         }
 
         Arrays.sort(intervals, (a,b ) -> Integer.compare(a[0], b[0]));
+        //System.out.println("---- " + Arrays.deepToString(intervals) + " ----");
 
         List<int[]> mergedList = new ArrayList<>();
         mergedList.add(intervals[0]);
